@@ -1,0 +1,797 @@
+{
+  "method": "First scene-entry frame with Batches Count >=1000; start 500ms after end of that frame; include next 3000ms by CPU Usage frame starts. Retain all selected frames including spikes. GPU positive values only; nanoseconds converted to ms. P95 nearest rank. Capture frames normalized to 1-based after load.",
+  "before": {
+    "file": "Baseline_OldBuildings_Cars4.data",
+    "scene_entry_frame": 49,
+    "window_start_ms": 1160.1044004293442,
+    "window_end_ms": 4160.104400429344,
+    "frame_start": 126,
+    "frame_end": 586,
+    "n": 461,
+    "sample_duration_s": 3.00411709679,
+    "CPU Usage Frame ms": {
+      "median": 6.1303,
+      "p95": 9.1582,
+      "mean": 6.516522986529284,
+      "max": 135.0437,
+      "n": 461
+    },
+    "CPU Total Frame Time": {
+      "median": 6.1325,
+      "p95": 9.1596,
+      "mean": 6.518913206073752,
+      "max": 135.0423,
+      "n": 461
+    },
+    "GPU Frame Time": {
+      "median": 3.542016,
+      "p95": 3.662848,
+      "mean": 3.539428595300261,
+      "max": 3.86048,
+      "n": 383
+    },
+    "Batches Count": {
+      "median": 3934.0,
+      "p95": 5579.0,
+      "mean": 3899.5986984815618,
+      "max": 7873.0,
+      "n": 461
+    },
+    "SetPass Calls Count": {
+      "median": 1900.0,
+      "p95": 3476.0,
+      "mean": 1849.2234273318873,
+      "max": 3691.0,
+      "n": 461
+    },
+    "Draw Calls Count": {
+      "median": 3953.0,
+      "p95": 5660.0,
+      "mean": 3945.8286334056397,
+      "max": 8094.0,
+      "n": 461
+    },
+    "Triangles Count": {
+      "median": 667122.0,
+      "p95": 934241.0,
+      "mean": 673839.1301518438,
+      "max": 1440222.0,
+      "n": 461
+    },
+    "Vertices Count": {
+      "median": 1157639.0,
+      "p95": 1623605.0,
+      "mean": 1160612.563991323,
+      "max": 2466157.0,
+      "n": 461
+    },
+    "WaitForLastPresent ms": {
+      "median": 2.4070000648498535,
+      "p95": 4.829400062561035,
+      "mean": 2.4453461971820825,
+      "max": 5.537499904632568,
+      "n": 461
+    },
+    "URP Total ms": {
+      "median": 1.74590003490448,
+      "p95": 2.3243000507354736,
+      "mean": 1.8033971742538981,
+      "max": 2.7569000720977783,
+      "n": 461
+    },
+    "Render Textures Bytes": {
+      "median": 562579624.0,
+      "p95": 562579624.0,
+      "mean": 562426090.6377441,
+      "max": 562579624.0,
+      "n": 461
+    },
+    "cpu_over_budget_count": 1,
+    "sensitivity_windows": {
+      "1000": {
+        "frame_start": 126,
+        "frame_end": 285,
+        "n": 160,
+        "sample_duration_s": 0.9998012989999999,
+        "CPU Usage Frame ms": {
+          "median": 6.1624,
+          "p95": 9.2142,
+          "mean": 6.24875811875,
+          "max": 10.2316,
+          "n": 160
+        },
+        "CPU Total Frame Time": {
+          "median": 6.1623,
+          "p95": 8.9432,
+          "mean": 6.244294975,
+          "max": 10.2365,
+          "n": 160
+        },
+        "GPU Frame Time": {
+          "median": 3.46368,
+          "p95": 3.575808,
+          "mean": 3.47531,
+          "max": 3.641856,
+          "n": 128
+        },
+        "Batches Count": {
+          "median": 3796.5,
+          "p95": 5479.0,
+          "mean": 3808.15625,
+          "max": 7599.0,
+          "n": 160
+        },
+        "SetPass Calls Count": {
+          "median": 1821.5,
+          "p95": 3418.0,
+          "mean": 1825.80625,
+          "max": 3594.0,
+          "n": 160
+        },
+        "Draw Calls Count": {
+          "median": 3799.5,
+          "p95": 5491.0,
+          "mean": 3841.4875,
+          "max": 7665.0,
+          "n": 160
+        },
+        "Triangles Count": {
+          "median": 645334.0,
+          "p95": 894052.0,
+          "mean": 646225.91875,
+          "max": 1299649.0,
+          "n": 160
+        },
+        "Vertices Count": {
+          "median": 1114332.0,
+          "p95": 1550062.0,
+          "mean": 1120743.0375,
+          "max": 2240236.0,
+          "n": 160
+        },
+        "WaitForLastPresent ms": {
+          "median": 2.3563499450683594,
+          "p95": 4.914599895477295,
+          "mean": 2.483199991018046,
+          "max": 5.32919979095459,
+          "n": 160
+        },
+        "URP Total ms": {
+          "median": 1.761900007724762,
+          "p95": 2.3201000690460205,
+          "mean": 1.8085162431001662,
+          "max": 2.7219998836517334,
+          "n": 160
+        },
+        "Render Textures Bytes": {
+          "median": 562579624.0,
+          "p95": 562579624.0,
+          "mean": 562137256.0,
+          "max": 562579624.0,
+          "n": 160
+        },
+        "cpu_over_budget_count": 0
+      },
+      "2000": {
+        "frame_start": 126,
+        "frame_end": 418,
+        "n": 293,
+        "sample_duration_s": 1.99964139778,
+        "CPU Usage Frame ms": {
+          "median": 6.3456,
+          "p95": 9.4017,
+          "mean": 6.824714668191127,
+          "max": 135.0437,
+          "n": 293
+        },
+        "CPU Total Frame Time": {
+          "median": 6.4235,
+          "p95": 9.4047,
+          "mean": 6.83084433447099,
+          "max": 135.0423,
+          "n": 293
+        },
+        "GPU Frame Time": {
+          "median": 3.501312,
+          "p95": 3.621376,
+          "mean": 3.5050771004366816,
+          "max": 3.753472,
+          "n": 229
+        },
+        "Batches Count": {
+          "median": 3838.0,
+          "p95": 5471.0,
+          "mean": 3852.3208191126278,
+          "max": 7873.0,
+          "n": 293
+        },
+        "SetPass Calls Count": {
+          "median": 1927.0,
+          "p95": 3418.0,
+          "mean": 1846.4812286689419,
+          "max": 3691.0,
+          "n": 293
+        },
+        "Draw Calls Count": {
+          "median": 3953.0,
+          "p95": 5590.0,
+          "mean": 3920.0,
+          "max": 8094.0,
+          "n": 293
+        },
+        "Triangles Count": {
+          "median": 664960.0,
+          "p95": 914689.0,
+          "mean": 665686.9488054607,
+          "max": 1440222.0,
+          "n": 293
+        },
+        "Vertices Count": {
+          "median": 1146456.0,
+          "p95": 1596633.0,
+          "mean": 1149412.5870307167,
+          "max": 2466157.0,
+          "n": 293
+        },
+        "WaitForLastPresent ms": {
+          "median": 2.441999912261963,
+          "p95": 4.916299819946289,
+          "mean": 2.4759511885649617,
+          "max": 5.537499904632568,
+          "n": 293
+        },
+        "URP Total ms": {
+          "median": 1.7963999509811401,
+          "p95": 2.373199939727783,
+          "mean": 1.8519102326839043,
+          "max": 2.7569000720977783,
+          "n": 293
+        },
+        "Render Textures Bytes": {
+          "median": 562579624.0,
+          "p95": 562579624.0,
+          "mean": 562338057.8566552,
+          "max": 562579624.0,
+          "n": 293
+        },
+        "cpu_over_budget_count": 1
+      },
+      "3000": {
+        "frame_start": 126,
+        "frame_end": 586,
+        "n": 461,
+        "sample_duration_s": 3.00411709679,
+        "CPU Usage Frame ms": {
+          "median": 6.1303,
+          "p95": 9.1582,
+          "mean": 6.516522986529284,
+          "max": 135.0437,
+          "n": 461
+        },
+        "CPU Total Frame Time": {
+          "median": 6.1325,
+          "p95": 9.1596,
+          "mean": 6.518913206073752,
+          "max": 135.0423,
+          "n": 461
+        },
+        "GPU Frame Time": {
+          "median": 3.542016,
+          "p95": 3.662848,
+          "mean": 3.539428595300261,
+          "max": 3.86048,
+          "n": 383
+        },
+        "Batches Count": {
+          "median": 3934.0,
+          "p95": 5579.0,
+          "mean": 3899.5986984815618,
+          "max": 7873.0,
+          "n": 461
+        },
+        "SetPass Calls Count": {
+          "median": 1900.0,
+          "p95": 3476.0,
+          "mean": 1849.2234273318873,
+          "max": 3691.0,
+          "n": 461
+        },
+        "Draw Calls Count": {
+          "median": 3953.0,
+          "p95": 5660.0,
+          "mean": 3945.8286334056397,
+          "max": 8094.0,
+          "n": 461
+        },
+        "Triangles Count": {
+          "median": 667122.0,
+          "p95": 934241.0,
+          "mean": 673839.1301518438,
+          "max": 1440222.0,
+          "n": 461
+        },
+        "Vertices Count": {
+          "median": 1157639.0,
+          "p95": 1623605.0,
+          "mean": 1160612.563991323,
+          "max": 2466157.0,
+          "n": 461
+        },
+        "WaitForLastPresent ms": {
+          "median": 2.4070000648498535,
+          "p95": 4.829400062561035,
+          "mean": 2.4453461971820825,
+          "max": 5.537499904632568,
+          "n": 461
+        },
+        "URP Total ms": {
+          "median": 1.74590003490448,
+          "p95": 2.3243000507354736,
+          "mean": 1.8033971742538981,
+          "max": 2.7569000720977783,
+          "n": 461
+        },
+        "Render Textures Bytes": {
+          "median": 562579624.0,
+          "p95": 562579624.0,
+          "mean": 562426090.6377441,
+          "max": 562579624.0,
+          "n": 461
+        },
+        "cpu_over_budget_count": 1
+      }
+    }
+  },
+  "after": {
+    "file": "After_NewBuildings_Cars4_FrameTiming.data",
+    "scene_entry_frame": 7,
+    "window_start_ms": 1058.5876172935182,
+    "window_end_ms": 4058.587617293518,
+    "frame_start": 109,
+    "frame_end": 725,
+    "n": 617,
+    "sample_duration_s": 3.00096999583,
+    "CPU Usage Frame ms": {
+      "median": 4.8304,
+      "p95": 6.9057,
+      "mean": 4.8638087452674235,
+      "max": 7.7412,
+      "n": 617
+    },
+    "CPU Total Frame Time": {
+      "median": 4.8337,
+      "p95": 6.909,
+      "mean": 4.866929810372771,
+      "max": 7.7396,
+      "n": 617
+    },
+    "GPU Frame Time": {
+      "median": 3.014656,
+      "p95": 3.129344,
+      "mean": 3.0138712131147543,
+      "max": 3.386368,
+      "n": 427
+    },
+    "Batches Count": {
+      "median": 2223.0,
+      "p95": 2762.0,
+      "mean": 2222.8638573743924,
+      "max": 4508.0,
+      "n": 617
+    },
+    "SetPass Calls Count": {
+      "median": 876.0,
+      "p95": 1392.0,
+      "mean": 879.805510534846,
+      "max": 1756.0,
+      "n": 617
+    },
+    "Draw Calls Count": {
+      "median": 2223.0,
+      "p95": 2801.0,
+      "mean": 2242.6369529983795,
+      "max": 4508.0,
+      "n": 617
+    },
+    "Triangles Count": {
+      "median": 217044.0,
+      "p95": 267148.0,
+      "mean": 219277.87034035657,
+      "max": 459659.0,
+      "n": 617
+    },
+    "Vertices Count": {
+      "median": 317088.0,
+      "p95": 391283.0,
+      "mean": 319356.90761750407,
+      "max": 671742.0,
+      "n": 617
+    },
+    "WaitForLastPresent ms": {
+      "median": 1.7525999546051025,
+      "p95": 3.5236001014709473,
+      "mean": 1.6608277092773824,
+      "max": 3.979099988937378,
+      "n": 617
+    },
+    "URP Total ms": {
+      "median": 1.5779999494552612,
+      "p95": 2.1006999015808105,
+      "mean": 1.6356991848257798,
+      "max": 3.542799949645996,
+      "n": 617
+    },
+    "Render Textures Bytes": {
+      "median": 675825832.0,
+      "p95": 675825832.0,
+      "mean": 675767757.7568882,
+      "max": 675825832.0,
+      "n": 617
+    },
+    "cpu_over_budget_count": 0,
+    "sensitivity_windows": {
+      "1000": {
+        "frame_start": 109,
+        "frame_end": 312,
+        "n": 204,
+        "sample_duration_s": 1.00297189778,
+        "CPU Usage Frame ms": {
+          "median": 4.8963,
+          "p95": 6.7936,
+          "mean": 4.916528910686274,
+          "max": 7.4083,
+          "n": 204
+        },
+        "CPU Total Frame Time": {
+          "median": 4.8971,
+          "p95": 6.8281,
+          "mean": 4.916156348039215,
+          "max": 7.411,
+          "n": 204
+        },
+        "GPU Frame Time": {
+          "median": 2.968576,
+          "p95": 3.048448,
+          "mean": 2.965910887417219,
+          "max": 3.24096,
+          "n": 151
+        },
+        "Batches Count": {
+          "median": 2164.0,
+          "p95": 2642.0,
+          "mean": 2153.421568627451,
+          "max": 2890.0,
+          "n": 204
+        },
+        "SetPass Calls Count": {
+          "median": 874.0,
+          "p95": 1344.0,
+          "mean": 883.9852941176471,
+          "max": 1751.0,
+          "n": 204
+        },
+        "Draw Calls Count": {
+          "median": 2168.5,
+          "p95": 2677.0,
+          "mean": 2179.857843137255,
+          "max": 4355.0,
+          "n": 204
+        },
+        "Triangles Count": {
+          "median": 197300.0,
+          "p95": 238513.0,
+          "mean": 201189.4068627451,
+          "max": 413327.0,
+          "n": 204
+        },
+        "Vertices Count": {
+          "median": 290615.5,
+          "p95": 355002.0,
+          "mean": 292350.82352941175,
+          "max": 600412.0,
+          "n": 204
+        },
+        "WaitForLastPresent ms": {
+          "median": 1.3743000030517578,
+          "p95": 3.2820000648498535,
+          "mean": 1.479504407716769,
+          "max": 3.7660999298095703,
+          "n": 204
+        },
+        "URP Total ms": {
+          "median": 1.5776999592781067,
+          "p95": 2.1201000213623047,
+          "mean": 1.6372078364970637,
+          "max": 3.542799949645996,
+          "n": 204
+        },
+        "Render Textures Bytes": {
+          "median": 675825832.0,
+          "p95": 675825832.0,
+          "mean": 675650185.882353,
+          "max": 675825832.0,
+          "n": 204
+        },
+        "cpu_over_budget_count": 0
+      },
+      "2000": {
+        "frame_start": 109,
+        "frame_end": 516,
+        "n": 408,
+        "sample_duration_s": 2.00026329705,
+        "CPU Usage Frame ms": {
+          "median": 4.7890999999999995,
+          "p95": 6.9231,
+          "mean": 4.902606120220589,
+          "max": 7.7412,
+          "n": 408
+        },
+        "CPU Total Frame Time": {
+          "median": 4.84665,
+          "p95": 6.9281,
+          "mean": 4.903659544117647,
+          "max": 7.7396,
+          "n": 408
+        },
+        "GPU Frame Time": {
+          "median": 2.990592,
+          "p95": 3.080192,
+          "mean": 2.9898276056338027,
+          "max": 3.259392,
+          "n": 284
+        },
+        "Batches Count": {
+          "median": 2185.0,
+          "p95": 2713.0,
+          "mean": 2196.950980392157,
+          "max": 4456.0,
+          "n": 408
+        },
+        "SetPass Calls Count": {
+          "median": 874.0,
+          "p95": 1358.0,
+          "mean": 880.1495098039215,
+          "max": 1754.0,
+          "n": 408
+        },
+        "Draw Calls Count": {
+          "median": 2189.0,
+          "p95": 2743.0,
+          "mean": 2220.2279411764707,
+          "max": 4467.0,
+          "n": 408
+        },
+        "Triangles Count": {
+          "median": 213527.0,
+          "p95": 258609.0,
+          "mean": 212936.65931372548,
+          "max": 448590.0,
+          "n": 408
+        },
+        "Vertices Count": {
+          "median": 307148.0,
+          "p95": 385407.0,
+          "mean": 309947.98529411765,
+          "max": 654399.0,
+          "n": 408
+        },
+        "WaitForLastPresent ms": {
+          "median": 1.6352499723434448,
+          "p95": 3.506700038909912,
+          "mean": 1.6119034266254555,
+          "max": 3.979099988937378,
+          "n": 408
+        },
+        "URP Total ms": {
+          "median": 1.594950020313263,
+          "p95": 2.152600049972534,
+          "mean": 1.6493943576134888,
+          "max": 3.542799949645996,
+          "n": 408
+        },
+        "Render Textures Bytes": {
+          "median": 675825832.0,
+          "p95": 675825832.0,
+          "mean": 675738008.9411764,
+          "max": 675825832.0,
+          "n": 408
+        },
+        "cpu_over_budget_count": 0
+      },
+      "3000": {
+        "frame_start": 109,
+        "frame_end": 725,
+        "n": 617,
+        "sample_duration_s": 3.00096999583,
+        "CPU Usage Frame ms": {
+          "median": 4.8304,
+          "p95": 6.9057,
+          "mean": 4.8638087452674235,
+          "max": 7.7412,
+          "n": 617
+        },
+        "CPU Total Frame Time": {
+          "median": 4.8337,
+          "p95": 6.909,
+          "mean": 4.866929810372771,
+          "max": 7.7396,
+          "n": 617
+        },
+        "GPU Frame Time": {
+          "median": 3.014656,
+          "p95": 3.129344,
+          "mean": 3.0138712131147543,
+          "max": 3.386368,
+          "n": 427
+        },
+        "Batches Count": {
+          "median": 2223.0,
+          "p95": 2762.0,
+          "mean": 2222.8638573743924,
+          "max": 4508.0,
+          "n": 617
+        },
+        "SetPass Calls Count": {
+          "median": 876.0,
+          "p95": 1392.0,
+          "mean": 879.805510534846,
+          "max": 1756.0,
+          "n": 617
+        },
+        "Draw Calls Count": {
+          "median": 2223.0,
+          "p95": 2801.0,
+          "mean": 2242.6369529983795,
+          "max": 4508.0,
+          "n": 617
+        },
+        "Triangles Count": {
+          "median": 217044.0,
+          "p95": 267148.0,
+          "mean": 219277.87034035657,
+          "max": 459659.0,
+          "n": 617
+        },
+        "Vertices Count": {
+          "median": 317088.0,
+          "p95": 391283.0,
+          "mean": 319356.90761750407,
+          "max": 671742.0,
+          "n": 617
+        },
+        "WaitForLastPresent ms": {
+          "median": 1.7525999546051025,
+          "p95": 3.5236001014709473,
+          "mean": 1.6608277092773824,
+          "max": 3.979099988937378,
+          "n": 617
+        },
+        "URP Total ms": {
+          "median": 1.5779999494552612,
+          "p95": 2.1006999015808105,
+          "mean": 1.6356991848257798,
+          "max": 3.542799949645996,
+          "n": 617
+        },
+        "Render Textures Bytes": {
+          "median": 675825832.0,
+          "p95": 675825832.0,
+          "mean": 675767757.7568882,
+          "max": 675825832.0,
+          "n": 617
+        },
+        "cpu_over_budget_count": 0
+      }
+    }
+  },
+  "secondary_before": {
+    "frame_start": 83,
+    "frame_end": 569,
+    "n": 487,
+    "sample_duration_s": 2.99498629605,
+    "CPU Usage Frame ms": {
+      "median": 6.0701,
+      "p95": 8.6459,
+      "mean": 6.149869191067761,
+      "max": 11.401,
+      "n": 487
+    },
+    "CPU Total Frame Time": {
+      "median": 6.0701,
+      "p95": 8.6162,
+      "mean": 6.151984782340863,
+      "max": 11.4074,
+      "n": 487
+    },
+    "GPU Frame Time": {
+      "median": 3.682304,
+      "p95": 3.789824,
+      "mean": 3.6789534307304783,
+      "max": 3.93728,
+      "n": 397
+    },
+    "Batches Count": {
+      "median": 4029.0,
+      "p95": 5740.0,
+      "mean": 4047.977412731006,
+      "max": 8465.0,
+      "n": 487
+    },
+    "SetPass Calls Count": {
+      "median": 1794.0,
+      "p95": 3459.0,
+      "mean": 1861.8973305954826,
+      "max": 4075.0,
+      "n": 487
+    },
+    "Draw Calls Count": {
+      "median": 3957.0,
+      "p95": 5771.0,
+      "mean": 4069.3757700205338,
+      "max": 11476.0,
+      "n": 487
+    },
+    "Triangles Count": {
+      "median": 722260.0,
+      "p95": 1001854.0,
+      "mean": 731213.0410677618,
+      "max": 1999333.0,
+      "n": 487
+    },
+    "Vertices Count": {
+      "median": 1214392.0,
+      "p95": 1718762.0,
+      "mean": 1230676.342915811,
+      "max": 3350930.0,
+      "n": 487
+    },
+    "WaitForLastPresent ms": {
+      "median": 2.333699941635132,
+      "p95": 4.684000015258789,
+      "mean": 2.377871238519447,
+      "max": 5.736000061035156,
+      "n": 487
+    },
+    "URP Total ms": {
+      "median": 1.6039999723434448,
+      "p95": 2.2279999256134033,
+      "mean": 1.7010244329362434,
+      "max": 4.908899784088135,
+      "n": 487
+    },
+    "Render Textures Bytes": {
+      "median": 503965864.0,
+      "p95": 503965864.0,
+      "mean": 503965864.0,
+      "max": 503965864.0,
+      "n": 487
+    },
+    "cpu_over_budget_count": 0
+  },
+  "median_reduction_percent": {
+    "CPU Usage Frame ms": 21.204508751610852,
+    "CPU Total Frame Time": 21.17896453322462,
+    "GPU Frame Time": 14.888696154958081,
+    "Batches Count": 43.492628368073206,
+    "SetPass Calls Count": 53.89473684210526,
+    "Triangles Count": 67.46562098087007,
+    "Vertices Count": 72.60907761400574,
+    "URP Total ms": 9.616821243628914
+  },
+  "source_sha256": {
+    "Baseline_OldBuildings_Cars4.data": "3215abcfc23ca2ef46ff11372367eec4305b04b7457bdfe2d1e8347209455959",
+    "After_NewBuildings_Cars4_FrameTiming.data": "306d79ef8c1198ffecee06a0e96a6501b6cfbeff416f3d830ec5133fc2063be5"
+  },
+  "limitations": [
+    "One capture per variant; 3-second exploratory window, not deterministic repeated benchmark.",
+    "Same early post-scene-load offset selected by rendering-count transition; does not prove equal NPC counts, camera framing/visibility or scene events.",
+    "0.5-second warm-up is short; first-load effects may persist.",
+    "Geometry, materials, textures, building scale/placement changed together; cannot attribute all savings solely to polygon count.",
+    "CPU Usage includes present waits, not CPU active cost.",
+    "GPU zeros excluded; positive sample coverage Before 383/461, After 427/617.",
+    "Baseline frame 301 (135.0437 ms) retained, so no claim that all baseline frames meet 60 FPS budget.",
+    "After frame 805 (60007.9063 ms) lies outside the selected window, not silently removed from its statistics.",
+    "Before FrameTiming capture used only as a secondary sanity check; not substituted for primary matched post-load sample.",
+    "Render Texture memory metric is larger After; no total-memory reduction claim."
+  ]
+}

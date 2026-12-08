@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace SandwichGame
@@ -37,6 +39,51 @@ namespace SandwichGame
         AudioClip serve;
         AudioClip fail;
         AudioClip roundWin;
+        public bool IsPrepared { get; private set; }
+        bool preparing;
+
+        // Loading the AudioClip object is not the same as loading its audio data.
+        // Prepare all sounds before gameplay, including sounds first used later in a round.
+        public IEnumerator PrepareForGameplay()
+        {
+            while (preparing) yield return null;
+            if (IsPrepared) yield break;
+            if (source == null) Build();
+            preparing = true;
+            try
+            {
+                var clips = new HashSet<AudioClip>
+                {
+                    backgroundMusic, cityAmbience,
+                    rawMeatFrying, cookedMeatFrying, burnedMeatFrying,
+                    customerTimeLow01, customerTimeLow02,
+                    customerReceivedFood01, customerReceivedFood02,
+                    customerNoFood01, customerNoFood02,
+                    pickup, drop, ding, burn, serve, fail, roundWin
+                };
+                if (restaurantAmbienceEnabled) clips.Add(restaurantAmbience);
+                foreach (var clip in clips)
+                {
+                    if (clip == null) continue;
+                    if (clip.loadState == AudioDataLoadState.Unloaded)
+                    {
+                        UnityEngine.Profiling.Profiler.BeginSample("GameAudio.PreloadAudioData");
+                        try { clip.LoadAudioData(); }
+                        finally { UnityEngine.Profiling.Profiler.EndSample(); }
+                    }
+                    while (clip.loadState == AudioDataLoadState.Loading) yield return null;
+                    if (clip.loadState != AudioDataLoadState.Loaded)
+                        Debug.LogWarning("Audio data could not be prepared: " + clip.name, this);
+                    // Keep preparation out of a single large startup frame.
+                    yield return null;
+                }
+                IsPrepared = true;
+                if (isActiveAndEnabled) StartAmbience();
+            }
+            finally { preparing = false; }
+        }
+
+        bool CanPlay(AudioClip clip) => IsPrepared && clip != null && clip.loadState == AudioDataLoadState.Loaded;
 
         public static GameAudio Create(Transform parent)
         {
@@ -118,7 +165,7 @@ namespace SandwichGame
         {
             if (fryingSource == null) return;
             fryingSource.volume = fryingVolume * AudioSettings.Effects;
-            if (frying && fryingSource.clip != null)
+            if (frying && CanPlay(fryingSource.clip))
             {
                 if (!fryingSource.isPlaying) fryingSource.Play();
             }
@@ -129,7 +176,7 @@ namespace SandwichGame
         {
             if (cookedFryingSource == null) return;
             cookedFryingSource.volume = fryingVolume * AudioSettings.Effects;
-            if (frying && cookedFryingSource.clip != null)
+            if (frying && CanPlay(cookedFryingSource.clip))
             {
                 if (!cookedFryingSource.isPlaying) cookedFryingSource.Play();
             }
@@ -140,7 +187,7 @@ namespace SandwichGame
         {
             if (burnedFryingSource == null) return;
             burnedFryingSource.volume = fryingVolume * .9f * AudioSettings.Effects;
-            if (frying && burnedFryingSource.clip != null)
+            if (frying && CanPlay(burnedFryingSource.clip))
             {
                 if (!burnedFryingSource.isPlaying) burnedFryingSource.Play();
             }
@@ -149,11 +196,16 @@ namespace SandwichGame
 
         void OnEnable()
         {
-            if (musicSource != null && musicSource.clip != null && !musicSource.isPlaying)
+            if (IsPrepared) StartAmbience();
+        }
+
+        void StartAmbience()
+        {
+            if (musicSource != null && CanPlay(musicSource.clip) && !musicSource.isPlaying)
                 musicSource.Play();
-            if (restaurantAmbienceEnabled && ambienceSource != null && ambienceSource.clip != null && !ambienceSource.isPlaying)
+            if (restaurantAmbienceEnabled && ambienceSource != null && CanPlay(ambienceSource.clip) && !ambienceSource.isPlaying)
                 ambienceSource.Play();
-            if (cityAmbienceSource != null && cityAmbienceSource.clip != null && !cityAmbienceSource.isPlaying)
+            if (cityAmbienceSource != null && CanPlay(cityAmbienceSource.clip) && !cityAmbienceSource.isPlaying)
                 cityAmbienceSource.Play();
         }
 
@@ -200,7 +252,7 @@ namespace SandwichGame
             if (source == null) return;
             var clip = Random.Range(0, 2) == 0 ? customerReceivedFood01 : customerReceivedFood02;
             if (clip == null) clip = customerReceivedFood01 != null ? customerReceivedFood01 : customerReceivedFood02;
-            if (clip != null) source.PlayOneShot(clip, customerVoiceVolume);
+            if (CanPlay(clip)) source.PlayOneShot(clip, customerVoiceVolume);
             else Play(serve);
         }
         public void Fail() => Play(fail);
@@ -209,7 +261,7 @@ namespace SandwichGame
             if (source == null) return;
             var clip = Random.Range(0, 2) == 0 ? customerTimeLow01 : customerTimeLow02;
             if (clip == null) clip = customerTimeLow01 != null ? customerTimeLow01 : customerTimeLow02;
-            if (clip != null) source.PlayOneShot(clip, customerVoiceVolume);
+            if (CanPlay(clip)) source.PlayOneShot(clip, customerVoiceVolume);
         }
 
         public void CustomerNoFood()
@@ -217,14 +269,14 @@ namespace SandwichGame
             if (source == null) return;
             var clip = Random.Range(0, 2) == 0 ? customerNoFood01 : customerNoFood02;
             if (clip == null) clip = customerNoFood01 != null ? customerNoFood01 : customerNoFood02;
-            if (clip != null) source.PlayOneShot(clip, customerVoiceVolume);
+            if (CanPlay(clip)) source.PlayOneShot(clip, customerVoiceVolume);
             else Play(fail);
         }
         public void RoundWin() => Play(roundWin);
 
         void Play(AudioClip clip)
         {
-            if (source == null || clip == null) return;
+            if (source == null || !CanPlay(clip)) return;
             source.PlayOneShot(clip);
         }
 

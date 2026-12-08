@@ -1,0 +1,14 @@
+Friend building import inspection
+No scene objects replaced. Materials cloned from original building toon material, with atlas texture and white tint.
+
+Building_A: texture 512x512; import scale 1
+Mesh Building_A: vertices 296, triangles 148, submeshes 1, local bounds (0.10, 0.21, 0.32)
+Imported world dimensions at default root: (10.00, 32.00, 20.50)
+
+Building_B: texture 512x512; import scale 1
+Mesh Building_B: vertices 87, triangles 44, submeshes 1, local bounds (0.18, 0.20, 0.14)
+Imported world dimensions at default root: (18.00, 14.00, 19.80)
+
+Building_C: texture 512x512; import scale 1
+Mesh Cube.007: vertices 44, triangles 22, submeshes 1, local bounds (0.15, 0.20, 0.08)
+Imported world dimensions at default root: (15.00, 7.68, 19.98)

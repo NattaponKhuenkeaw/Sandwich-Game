@@ -1,0 +1,25 @@
+AfterAudio_Run1.data inspection
+Native Unity 6000.3.4f1 ProfilerDriver.LoadProfile loaded 2000 frames.
+Reader history was explicitly set to 4000; loaded range remained 0..1999.
+Capture highlights header also indicates 2000 frames.
+Saved range spans approximately 9.668 seconds of Main Thread frame time.
+
+No GameAudio.PreloadAudioData or SoundManager.LoadFMODSound samples found on
+Main Thread in this saved range. Controller.Update is present throughout.
+This supports absence of the old synchronous load in this recorded gameplay
+segment only. It does NOT prove the preparation/startup was captured, or that
+each requested first-use event occurred within these saved frames.
+
+Largest frame with no SetPlayerFocus/SetPlayerPause markers:
+Reloaded UI frame 1592 (raw index 1591): CPU 8.5654 ms.
+Largest overall: frame 1999, CPU 8.9916 ms, includes focus/pause markers.
+Exclude frame 1999 from gameplay worst-frame evidence.
+
+Before evidence: old-buildings frame 301, CPU 135.0437 ms,
+SoundManager.LoadFMODSound 130.344 ms. Different captures/building workloads;
+do not claim an audio-only percentage improvement from these two frames.
+
+Screenshot first: reload AfterAudio_Run1.data, select frame 1592,
+CPU Usage Timeline Main Thread, then inspect hierarchy details.
+Collect startup/preload in a separate short capture to show loading moved
+before gameplay. Current recording is insufficient for that claim.

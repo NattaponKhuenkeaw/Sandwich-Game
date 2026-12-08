@@ -1,0 +1,24 @@
+AfterAudio round 2 inspection
+
+Startup_Run2: 2000 retained Main Thread frames; summed frame time ~8.179 s.
+10 frames contain GameAudio.PreloadAudioData; 11 contain LoadFMODSound.
+Relative frame671 CPU7.2646 ms; preload0.0146 ms.
+Relative frame752 CPU3.7769 ms; preload0.0131 ms.
+Startup worst relative669 CPU118.6011 ms; LoadFMODSound0.0612 ms / 7 calls.
+Relative847 CPU16.2546 ms; Controller.Start coroutine13.6000 ms.
+Preload sample time is submission cost, not total asynchronous preparation time.
+
+Gameplay_Run2: 2000 retained frames, summed Main Thread frame time ~9.307 s.
+No Main Thread GameAudio.PreloadAudioData or SoundManager.LoadFMODSound samples.
+Worst frame without focus/pause markers: relative744 CPU7.9531 ms.
+Other high frames: relative1392 CPU7.6492 ms, relative885 CPU7.6371 ms.
+These relative indices must be offset to the current Profiler UI range:
+UI_frame = displayed_last_frame - 2000 + relative_frame.
+
+Coverage limitation: cannot certify pickup, cooked and burned first-use events
+all exist in this saved segment. Current game cooks raw meat for10 s and then
+burns cooked meat after another10 s. Recording continuously until burned at
+uncapped frame rate exceeded retained frame history; pickup/early cooking may
+have rolled out. Do not present as complete first-use validation.
+Next: confirm UI frame range, capture worst-frame screenshot, then collect
+separate short event captures (or instrument/stream full capture if requested).

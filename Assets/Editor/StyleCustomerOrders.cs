@@ -38,7 +38,19 @@ public static class StyleCustomerOrders
             using (var scope = new PrefabUtility.EditPrefabContentsScope("Assets/SandwichGame/Prefabs/Kitchen.prefab"))
                 foreach (var customer in scope.prefabContentsRoot.GetComponentsInChildren<SandwichGame.CustomerAgent>(true))
                 {
+                    customer.RepairBubble();
+                    // The current UI prefab owns its frame; only legacy bubbles
+                    // create an OrderPanelFrame through StyleOrderBubble.
+                    var currentUI = customer.GetComponentInChildren<SandwichGame.CustomerOrderUI>(true);
+                    if (currentUI != null)
+                    {
+                        if (currentUI.Canvas == null || currentUI.OrderIcon == null ||
+                            currentUI.Quantity == null || currentUI.TimerFill == null)
+                            throw new Exception("CustomerOrderUI has missing references: " + customer.name);
+                        continue;
+                    }
                     customer.EnsureOrderIcon(); customer.StyleOrderBubble(); customer.RefreshBubble();
+                    if (customer.Bubble == null) throw new Exception("Customer bubble missing: " + customer.name);
                     var panel = customer.Bubble.transform.Find("OrderPanelFrame");
                     if (panel == null) throw new Exception("Frame missing");
                 }

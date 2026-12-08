@@ -1,0 +1,17 @@
+{
+  "design_id": "DAHdHtPsZ5Y",
+  "title": "Hamburgy Final Project — Building & Audio Results 16:9",
+  "edit_url": "https://www.canva.com/d/p_JZ0VgkTIKbMSe",
+  "view_url": "https://www.canva.com/d/7sSCc7ROwERw4zi",
+  "page_count": 22,
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "source": "Hamburgy-Final-AudioResults-Canva.html",
+  "evidence_images": 13,
+  "preserved_previous_design": "DAHdHU9tNlo",
+  "validation": "Read all 22 pages and dimensions back from Canva. Visually checked cover, preload evidence, event layout, limitations and summary. Audio screenshots imported as images.",
+  "claims": "Preload found in two startup runs; no LoadFMODSound on Main Thread in inspected gameplay captures. No audio-only percent improvement or complete cold first-use claim.",
+  "limitations": "Startup spikes retained; audio worker time, total preparation time, audio memory and controlled first-use validation remain unmeasured."
+}

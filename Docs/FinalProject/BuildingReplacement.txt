@@ -1,0 +1,10 @@
+Building replacement
+Backup: Designs/Backups/BuildingReplacement/20261207-134213/SampleScene.unity
+4 original building mesh renderers -> 4 replacement buildings. Overlapping B1 pair separated within their combined world footprint (1m gap). Scale fitted to old world bounds; camera, traffic and render settings unchanged.
+Disabled original group: Building_C1_prefab; renderers=1
+Disabled original group: Building_B1_prefab; renderers=2
+Disabled original group: Building_K_prefab; renderers=1
+Building_C1 -> Building_C; target center (-100.49, 15.17, -42.25); bounds (22.92, 29.73, 10.78); original material slots 14 -> 1
+Building_B1 -> Building_A; target center (-27.85, 25.18, -23.33); bounds (13.84, 49.54, 18.55); original material slots 11 -> 1
+Building_B1 (1) -> Building_A; target center (-42.69, 25.18, -23.33); bounds (13.84, 49.54, 18.55); original material slots 11 -> 1
+Building_K -> Building_B; target center (-63.80, 18.05, -26.64); bounds (32.21, 35.29, 16.10); original material slots 14 -> 1

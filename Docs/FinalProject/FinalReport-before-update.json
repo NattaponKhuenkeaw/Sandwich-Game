@@ -1,0 +1,1228 @@
+{
+  "created_time": "2026-12-07T02:05:47.662Z",
+  "modified_time": "2026-12-07T02:06:43.745Z",
+  "documentId": "1fTIenKHw7L_FRR4tG2pF_67hCthZ0r6uIvh38Vjy2mk",
+  "title": "GI422 Final Project — Sandwich-Game — แมวหง่าวสุดตึง (ร่างก่อนวัด)",
+  "revisionId": "AHj4eMQeJ0xp7_cid_K_gkLsevFIzUZBzE5QQtUIcH8BAFRqZbmdNeuYztqFoZ2QEfk18fDTXM2SGeTILpBb-hSzLkWMtUjpW2lx_-ZohBg",
+  "suggestionsViewMode": "SUGGESTIONS_INLINE",
+  "url": null,
+  "body": null,
+  "tabs": [
+    {
+      "tabId": "t.0",
+      "title": "Tab 1",
+      "parentTabId": null,
+      "index": 0,
+      "nestingLevel": null,
+      "iconEmoji": null,
+      "body": {
+        "content": [
+          {
+            "endIndex": 1,
+            "sectionBreak": {
+              "sectionStyle": {
+                "columnSeparatorStyle": "NONE",
+                "contentDirection": "LEFT_TO_RIGHT",
+                "sectionType": "CONTINUOUS"
+              }
+            }
+          },
+          {
+            "startIndex": 1,
+            "endIndex": 52,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 1,
+                  "endIndex": 52,
+                  "textRun": {
+                    "content": "GI422 Final Project: Game Performance Optimization\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.dphdzwdanw9b",
+                "namedStyleType": "TITLE",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 52,
+            "endIndex": 99,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 52,
+                  "endIndex": 99,
+                  "textRun": {
+                    "content": "Sandwich-Game (Hamburgy) — กลุ่มแมวหง่าวสุดตึง\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.eumx9xwv2008",
+                "namedStyleType": "SUBTITLE",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 99,
+            "endIndex": 225,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 99,
+                  "endIndex": 225,
+                  "textRun": {
+                    "content": "สถานะ: ร่างแผนก่อนเก็บ Baseline ยังไม่มีผล Before/After และยังไม่ได้ยืนยันคอขวด ห้ามใช้ตัวเลขจากโปรเจกต์ทดลอง AS9 แทนผลเกมนี้\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 225,
+            "endIndex": 270,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 225,
+                  "endIndex": 270,
+                  "textRun": {
+                    "content": "1. Baseline และ Performance Target (4 คะแนน)\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.tbtcta32fzgz",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 270,
+            "endIndex": 391,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 270,
+                  "endIndex": 391,
+                  "textRun": {
+                    "content": "สมาชิก: ณัฐพนธ์ เขื่อนแก้ว 1660701119, สิรวิชญ์ มณีวรรณ์ 1660701291 และ ภศิน เจมส์ จอห์นสัน 1660701903 — กลุ่มเรียน 429B\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 391,
+            "endIndex": 539,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 391,
+                  "endIndex": 539,
+                  "textRun": {
+                    "content": "เป้าหมายเสนอสำหรับงานนี้: Windows PC, 1920 × 1080, 60 FPS หรือ 16.67 ms/frame โดยรักษาหน้าตาและระบบเล่นเดิม เป้าหมายนี้เป็นแผน ยังไม่ใช่ผลทดสอบผ่าน\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 539,
+            "endIndex": 726,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 539,
+                  "endIndex": 726,
+                  "textRun": {
+                    "content": "ตรวจจากโปรเจกต์: Unity 6000.7.0b3; Build Scenes คือ Menu → SampleScene ส่วนสคริปต์ SandwichGameController ตั้ง targetFrameRate = -1 ต้องตรวจค่า VSync และความละเอียดจริงของ Build อีกครั้ง\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 726,
+            "endIndex": 874,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 726,
+                  "endIndex": 874,
+                  "textRun": {
+                    "content": "เครื่องที่วางแผนใช้: Ryzen 5 4500, RTX 4060 8 GB, RAM 16 GB, Windows 11 อ้างอิงเครื่องที่ใช้ AS9 และต้องยืนยันว่าเป็นเครื่องเดียวกับที่ใช้วัด Final\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 874,
+            "endIndex": 1074,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 874,
+                  "endIndex": 1074,
+                  "textRun": {
+                    "content": "จุดวัด: (A) หน้า Menu หลังโหลดเสร็จ (B) เคาน์เตอร์ SampleScene ขณะลูกค้าเข้าที่แล้ว (C) กล้องเคาน์เตอร์เดิมขณะลูกค้ารายหนึ่งออกและรายใหม่เข้ามา โดยแยกช่วงโหลดครั้งแรกออกจากการเปลี่ยนลูกค้ารอบต่อ ๆ ไป\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 1074,
+            "endIndex": 1375,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 1074,
+                  "endIndex": 1375,
+                  "textRun": {
+                    "content": "วิธีเก็บ: ใช้ Development Build เชื่อม Windows Player, Deep Profile ปิด, VSync ปิดและปลด FPS cap ระหว่างวัด รออุ่นเครื่องอย่างน้อย 10 วินาที เก็บช่วงเล่นอย่างน้อย 30 วินาที และเหตุการณ์เปลี่ยนลูกค้าอย่างน้อย 10 ครั้งถ้าทำซ้ำได้ คงกล้อง Quality Resolution จำนวนลูกค้า และลำดับการเล่นก่อน–หลังให้ตรงกัน\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 1375,
+            "endIndex": 1618,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 1375,
+                  "endIndex": 1618,
+                  "textRun": {
+                    "content": "ข้อมูล Baseline ที่ต้องเติม: ชื่อ Build/รุ่น, เครื่องจริง, Resolution/Quality/VSync/FPS cap, วิธีทำซ้ำ, Capture/ช่วงเฟรม, Frame/Main/Render/GPU เป็น ms, GC Alloc, เวลาเฟรมปกติและเฟรมเปลี่ยนลูกค้า หากไม่มีค่า GPU ให้ระบุว่าไม่มีข้อมูล ไม่ใส่ 0\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 1618,
+            "endIndex": 1665,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 1618,
+                  "endIndex": 1665,
+                  "textRun": {
+                    "content": "2. Profiling และ Bottleneck Analysis (6 คะแนน)\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.mf5edx7zd0tp",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 1665,
+            "endIndex": 1934,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 1665,
+                  "endIndex": 1934,
+                  "textRun": {
+                    "content": "ข้อสังเกตจากโค้ด ยังไม่ใช่ผล Profiling: CustomerFlow.AddWaiting สร้างลูกค้าด้วย Instantiate และค้นหา Collider/Canvas/Visual; CustomerFlow.Leave ทำลาย GameObject ด้วย Destroy เมื่อออกจากฉาก จึงเป็นจุดต้องสงสัยสำหรับ CPU spike และการจัดสรรหน่วยความจำระหว่างเปลี่ยนลูกค้า\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 1934,
+            "endIndex": 2149,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 1934,
+                  "endIndex": 2149,
+                  "textRun": {
+                    "content": "หลักฐานโค้ด: Assets/Scripts/SandwichGame/CustomerFlow.cs บรรทัด 69 (Instantiate), 76/120/155/167 (ค้นหา component) และ 178 (Destroy) การพบคำสั่งเหล่านี้ไม่ยืนยันว่าเป็นต้นทุนสูง ต้องดูเวลาและ Call Stack ใน Profiler\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 2149,
+            "endIndex": 2377,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2149,
+                  "endIndex": 2377,
+                  "textRun": {
+                    "content": "หลักฐานที่ต้องเก็บ: CPU Usage Timeline/Hierarchy ในเฟรมเปลี่ยนลูกค้า พร้อมชื่อ marker, Calls, Time ms และ GC Alloc; เปรียบเทียบกับเฟรมปกติและช่วงเรนเดอร์ หากพบว่า GPU หรือการรอเรนเดอร์เป็นตัวจำกัดหลัก ต้องปรับหัวข้อให้ตรงผลจริง\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 2377,
+            "endIndex": 2468,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2377,
+                  "endIndex": 2468,
+                  "textRun": {
+                    "content": "ข้อสรุปคอขวด: รอ Baseline — ยังไม่ระบุว่า CPU-bound, GPU-bound หรือ GC เป็นสาเหตุของ spike\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 2468,
+            "endIndex": 2503,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2468,
+                  "endIndex": 2503,
+                  "textRun": {
+                    "content": "3. Optimization Strategy (5 คะแนน)\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.xdewsqp005y1",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 2503,
+            "endIndex": 2669,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2503,
+                  "endIndex": 2669,
+                  "textRun": {
+                    "content": "แนวทางทดลองที่เสนอ หาก Baseline ยืนยันต้นทุนการสร้าง/ทำลายลูกค้า: ใช้ Object Pool นำลูกค้าที่ออกจากฉากกลับมาใช้ซ้ำ โดยคงจำนวนลูกค้า รูปลักษณ์ ทางเดิน และกติกาเกมเดิม\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 2669,
+            "endIndex": 2814,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2669,
+                  "endIndex": 2814,
+                  "textRun": {
+                    "content": "สมมติฐาน: การนำ instance กลับมาใช้ซ้ำอาจลดงาน Instantiate/Destroy และ allocation ในเฟรมเปลี่ยนลูกค้า โดยไม่จำเป็นต้องลดเวลา GPU หรือเวลาเฟรมปกติ\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 2814,
+            "endIndex": 2964,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2814,
+                  "endIndex": 2964,
+                  "textRun": {
+                    "content": "คำทำนายเชิงตัวเลข: ยังไม่ตั้งช่วง ms จนกว่าจะมี Baseline จากนั้นบันทึกค่าคาดและเหตุผลก่อนแก้โค้ด เปรียบเทียบทั้งต้นทุนช่วงเปลี่ยนลูกค้าและเวลาเฟรมรวม\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 2964,
+            "endIndex": 3180,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 2964,
+                  "endIndex": 3180,
+                  "textRun": {
+                    "content": "Trade-off: Pool ใช้หน่วยความจำคงไว้มากขึ้นและอาจเพิ่มเวลาอุ่นระบบ ต้องจำกัดจำนวน instance และล้างสถานะออร์เดอร์ เวลาอดทน เสียง Collider, Canvas, Animator และการเคลื่อนที่ให้ครบ ไม่สร้างงานหนักย้ายไปเฟรมอื่นโดยไม่วัด\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 3180,
+            "endIndex": 3208,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3180,
+                  "endIndex": 3208,
+                  "textRun": {
+                    "content": "4. Implementation (5 คะแนน)\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.qwld6lfvz3kc",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 3208,
+            "endIndex": 3354,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3208,
+                  "endIndex": 3354,
+                  "textRun": {
+                    "content": "สถานะ: ยังไม่แก้โค้ดเพื่อรักษา Baseline ก่อนทดลอง เก็บสำเนา Before และระบุรุ่น Build ให้ชัด แล้วค่อยเพิ่ม Pool เฉพาะ CustomerFlow หลังตรวจหลักฐาน\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 3354,
+            "endIndex": 3537,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3354,
+                  "endIndex": 3537,
+                  "textRun": {
+                    "content": "ลำดับดำเนินงาน: เก็บ Before → ยืนยัน marker ต้นเหตุ → บันทึกคำทำนาย → แก้ตัวแปรเดียว → สร้าง After → ทดสอบพฤติกรรมและวัดซ้ำ หาก Pool ไม่ใช่คำตอบจาก Baseline ให้เลือกวิธีใหม่ตามข้อมูล\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 3537,
+            "endIndex": 3744,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3537,
+                  "endIndex": 3744,
+                  "textRun": {
+                    "content": "ตรวจพฤติกรรมหลังแก้: ลูกค้าเข้าคิว/เข้าที่/ออกได้ครบ ออร์เดอร์ใหม่ถูกต้อง Timer เริ่มใหม่ Collider และฟองคำสั่งแสดงถูกต้อง ไม่มีลูกค้าหาย ซ้อน ค้าง หรือจำนวน Pool เพิ่มไม่สิ้นสุด และเริ่มวันใหม่/กลับเมนูได้\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 3744,
+            "endIndex": 3785,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3744,
+                  "endIndex": 3785,
+                  "textRun": {
+                    "content": "5. Validation: Before vs After (5 คะแนน)\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.2n78o8jon2l",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 3785,
+            "endIndex": 3884,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3785,
+                  "endIndex": 3884,
+                  "textRun": {
+                    "content": "ผล Before: ยังไม่เก็บ | ผล After: ยังไม่เก็บ | ผลต่าง ms: ยังไม่คำนวณ | คอขวดหลังแก้: ยังไม่ยืนยัน\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 3884,
+            "endIndex": 4083,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 3884,
+                  "endIndex": 4083,
+                  "textRun": {
+                    "content": "วัดด้วยเงื่อนไขเดียวกันและจำนวนเหตุการณ์ใกล้เคียงกัน รายงานค่ากลางและเฟรมช้าสุดของช่วงที่เลือกตามวิธีที่ระบุ พร้อมเวลา CPU marker และ allocation ห้ามเลือกเพียงเฟรมดีที่สุดหรือบวก Main + Render + GPU\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 4083,
+            "endIndex": 4281,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4083,
+                  "endIndex": 4281,
+                  "textRun": {
+                    "content": "ภาพที่ต้องแนบ: สถานะ Player/การตั้งค่าจริง, ภาพมุมกล้องเดียวกัน Before/After, Timeline เฟรมเหตุการณ์, Hierarchy ของงานเป้าหมาย และข้อมูลหน่วยความจำที่ใช้ตัดสิน Trade-off ระบุกรณีที่ไม่ดีขึ้นตามจริง\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 4281,
+            "endIndex": 4463,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4281,
+                  "endIndex": 4463,
+                  "textRun": {
+                    "content": "สูตรรายงาน: เวลาที่ลดได้ = Before − After; เปอร์เซ็นต์ที่ลด = (Before − After) ÷ Before × 100 เปรียบเทียบเฉพาะตัวชี้วัดและเงื่อนไขเดียวกัน พร้อมตรวจว่าเฟรมอยู่ภายใน 16.67 ms หรือไม่\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 4463,
+            "endIndex": 4511,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4463,
+                  "endIndex": 4511,
+                  "textRun": {
+                    "content": "6. Technical Presentation และ Defense (5 คะแนน)\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.t6b9ngo58f4j",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 4511,
+            "endIndex": 4641,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4511,
+                  "endIndex": 4641,
+                  "textRun": {
+                    "content": "Part A — Optimization Report: เอกสารฉบับนี้เมื่อเติมผลจริง พร้อมหลักฐาน Baseline, Bottleneck, วิธีแก้, Before/After และ Trade-off\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 4641,
+            "endIndex": 4813,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4641,
+                  "endIndex": 4813,
+                  "textRun": {
+                    "content": "Part B — Live Demonstration: เปิดเกม Before และ After ด้วยวิธีเข้าจุดวัดเดียวกัน เปิด Profiler แสดง marker ต้นเหตุและผลหลังแก้ พร้อมแสดงว่า gameplay และคุณภาพภาพยังถูกต้อง\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 4813,
+            "endIndex": 4971,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4813,
+                  "endIndex": 4971,
+                  "textRun": {
+                    "content": "Part C — Technical Defense: อธิบายว่าเลือกปัญหานี้จากหลักฐานใด ทำไมวิธีแก้จึงช่วย ส่วนใดไม่ดีขึ้น แลกอะไร และคอขวดย้ายหรือไม่ สมาชิกควรอธิบายผลและข้อจำกัดได้\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 4971,
+            "endIndex": 4981,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4971,
+                  "endIndex": 4981,
+                  "textRun": {
+                    "content": "ขั้นถัดไป\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "headingId": "h.51v4ryaebvg1",
+                "namedStyleType": "HEADING_1",
+                "direction": "LEFT_TO_RIGHT",
+                "keepWithNext": true
+              }
+            }
+          },
+          {
+            "startIndex": 4981,
+            "endIndex": 5219,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 4981,
+                  "endIndex": 5219,
+                  "textRun": {
+                    "content": "เปิด Build ของ Sandwich-Game และเชื่อม Profiler กับ Windows Player ก่อน ยังไม่แก้โค้ดหรือปรับกราฟิก เก็บภาพหน้าเคาน์เตอร์และ Profiler เพื่อเลือกปัญหาจริง หาก Build ปัจจุบันไม่ใช่รุ่นในโปรเจกต์นี้ ให้ระบุและทำ Before/After จากรุ่นเดียวกัน\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 5219,
+            "endIndex": 5329,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 5219,
+                  "endIndex": 5329,
+                  "textRun": {
+                    "content": "แหล่งเกณฑ์งาน: GI422 Module 9 หน้า 4–5 — https://www.canva.com/design/DAHb0dl2KWA/0w2hHjCQMwCioU2qTZkvKg/view\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          },
+          {
+            "startIndex": 5329,
+            "endIndex": 5330,
+            "paragraph": {
+              "elements": [
+                {
+                  "startIndex": 5329,
+                  "endIndex": 5330,
+                  "textRun": {
+                    "content": "\n",
+                    "textStyle": {}
+                  }
+                }
+              ],
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT"
+              }
+            }
+          }
+        ]
+      },
+      "headers": null,
+      "footers": null,
+      "footnotes": null,
+      "documentStyle": {
+        "background": {
+          "color": {
+            "color": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+          "magnitude": 56.69291338582678,
+          "unit": "PT"
+        },
+        "marginBottom": {
+          "magnitude": 56.69291338582678,
+          "unit": "PT"
+        },
+        "marginRight": {
+          "magnitude": 56.69291338582678,
+          "unit": "PT"
+        },
+        "marginLeft": {
+          "magnitude": 56.69291338582678,
+          "unit": "PT"
+        },
+        "pageSize": {
+          "height": {
+            "magnitude": 841.8897637795277,
+            "unit": "PT"
+          },
+          "width": {
+            "magnitude": 595.2755905511812,
+            "unit": "PT"
+          }
+        },
+        "marginHeader": {
+          "magnitude": 36,
+          "unit": "PT"
+        },
+        "marginFooter": {
+          "magnitude": 36,
+          "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true,
+        "documentFormat": {
+          "documentMode": "PAGES"
+        }
+      },
+      "suggestedDocumentStyleChanges": null,
+      "namedStyles": {
+        "styles": [
+          {
+            "namedStyleType": "NORMAL_TEXT",
+            "textStyle": {
+              "bold": false,
+              "italic": false,
+              "underline": false,
+              "strikethrough": false,
+              "smallCaps": false,
+              "backgroundColor": {},
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {}
+                }
+              },
+              "fontSize": {
+                "magnitude": 11,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Arial",
+                "weight": 400
+              },
+              "baselineOffset": "NONE"
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "alignment": "START",
+              "lineSpacing": 115,
+              "direction": "LEFT_TO_RIGHT",
+              "spacingMode": "COLLAPSE_LISTS",
+              "spaceAbove": {
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "unit": "PT"
+              },
+              "borderBetween": {
+                "color": {},
+                "width": {
+                  "unit": "PT"
+                },
+                "padding": {
+                  "unit": "PT"
+                },
+                "dashStyle": "SOLID"
+              },
+              "borderTop": {
+                "color": {},
+                "width": {
+                  "unit": "PT"
+                },
+                "padding": {
+                  "unit": "PT"
+                },
+                "dashStyle": "SOLID"
+              },
+              "borderBottom": {
+                "color": {},
+                "width": {
+                  "unit": "PT"
+                },
+                "padding": {
+                  "unit": "PT"
+                },
+                "dashStyle": "SOLID"
+              },
+              "borderLeft": {
+                "color": {},
+                "width": {
+                  "unit": "PT"
+                },
+                "padding": {
+                  "unit": "PT"
+                },
+                "dashStyle": "SOLID"
+              },
+              "borderRight": {
+                "color": {},
+                "width": {
+                  "unit": "PT"
+                },
+                "padding": {
+                  "unit": "PT"
+                },
+                "dashStyle": "SOLID"
+              },
+              "indentFirstLine": {
+                "unit": "PT"
+              },
+              "indentStart": {
+                "unit": "PT"
+              },
+              "indentEnd": {
+                "unit": "PT"
+              },
+              "keepLinesTogether": false,
+              "keepWithNext": false,
+              "avoidWidowAndOrphan": true,
+              "shading": {
+                "backgroundColor": {}
+              },
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "HEADING_1",
+            "textStyle": {
+              "fontSize": {
+                "magnitude": 20,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "magnitude": 20,
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 6,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "HEADING_2",
+            "textStyle": {
+              "bold": false,
+              "fontSize": {
+                "magnitude": 16,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "magnitude": 18,
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 6,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "HEADING_3",
+            "textStyle": {
+              "bold": false,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.2627451,
+                    "green": 0.2627451,
+                    "blue": 0.2627451
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 14,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "magnitude": 16,
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 4,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "HEADING_4",
+            "textStyle": {
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.4,
+                    "green": 0.4,
+                    "blue": 0.4
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 12,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "magnitude": 14,
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 4,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "HEADING_5",
+            "textStyle": {
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.4,
+                    "green": 0.4,
+                    "blue": 0.4
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 11,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "magnitude": 12,
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 4,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "HEADING_6",
+            "textStyle": {
+              "italic": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.4,
+                    "green": 0.4,
+                    "blue": 0.4
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 11,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "magnitude": 12,
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 4,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "TITLE",
+            "textStyle": {
+              "fontSize": {
+                "magnitude": 26,
+                "unit": "PT"
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 3,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          },
+          {
+            "namedStyleType": "SUBTITLE",
+            "textStyle": {
+              "italic": false,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.4,
+                    "green": 0.4,
+                    "blue": 0.4
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 15,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Arial",
+                "weight": 400
+              }
+            },
+            "paragraphStyle": {
+              "namedStyleType": "NORMAL_TEXT",
+              "direction": "LEFT_TO_RIGHT",
+              "spaceAbove": {
+                "unit": "PT"
+              },
+              "spaceBelow": {
+                "magnitude": 16,
+                "unit": "PT"
+              },
+              "keepLinesTogether": true,
+              "keepWithNext": true,
+              "pageBreakBefore": false
+            }
+          }
+        ]
+      },
+      "suggestedNamedStylesChanges": null,
+      "lists": null,
+      "dropdownDefinitions": null,
+      "namedRanges": null,
+      "inlineObjects": null,
+      "positionedObjects": null,
+      "documentId": "1fTIenKHw7L_FRR4tG2pF_67hCthZ0r6uIvh38Vjy2mk",
+      "document_url": "https://docs.google.com/document/d/1fTIenKHw7L_FRR4tG2pF_67hCthZ0r6uIvh38Vjy2mk"
+    }
+  ],
+  "document_url": "https://docs.google.com/document/d/1fTIenKHw7L_FRR4tG2pF_67hCthZ0r6uIvh38Vjy2mk"
+}

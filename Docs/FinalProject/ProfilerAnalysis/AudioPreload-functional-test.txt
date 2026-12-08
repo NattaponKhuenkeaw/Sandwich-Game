@@ -1,0 +1,1 @@
+SUCCESS: audio loaded before gameplay; one-shot calls exercised; music, city ambience and three frying loops played.

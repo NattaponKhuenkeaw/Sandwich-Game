@@ -1,0 +1,41 @@
+[
+  {
+    "file": "After_NewBuildings_Cars4_FrameTiming.data",
+    "frames": 1132,
+    "summed_cpu_duration_s": 66.09594111028001,
+    "cpu_median_ms": 4.8779,
+    "cpu_p95_nearest_rank_ms": 6.9591,
+    "cpu_max_ms": 60007.9063,
+    "gpu_positive_samples": 783,
+    "gpu_zero_or_missing": 349,
+    "gpu_positive_median_ms": 3.044352,
+    "frames_over_16_67ms": 6,
+    "status": "Exploratory only: workload equivalence unverified"
+  },
+  {
+    "file": "Baseline_OldBuildings_Cars4.data",
+    "frames": 2000,
+    "summed_cpu_duration_s": 12.80032688719,
+    "cpu_median_ms": 5.9966,
+    "cpu_p95_nearest_rank_ms": 8.8586,
+    "cpu_max_ms": 527.3396,
+    "gpu_positive_samples": 1642,
+    "gpu_zero_or_missing": 358,
+    "gpu_positive_median_ms": 3.639296,
+    "frames_over_16_67ms": 4,
+    "status": "Exploratory only: workload equivalence unverified"
+  },
+  {
+    "file": "Baseline_OldBuildings_Cars4_FrameTiming.data",
+    "frames": 2000,
+    "summed_cpu_duration_s": 12.27406918388,
+    "cpu_median_ms": 6.0701,
+    "cpu_p95_nearest_rank_ms": 8.6656,
+    "cpu_max_ms": 12.4142,
+    "gpu_positive_samples": 1666,
+    "gpu_zero_or_missing": 334,
+    "gpu_positive_median_ms": 3.749376,
+    "frames_over_16_67ms": 0,
+    "status": "Exploratory only: workload equivalence unverified"
+  }
+]

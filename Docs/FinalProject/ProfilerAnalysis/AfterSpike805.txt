@@ -1,0 +1,25 @@
+0 | Main Thread | 60007.91
+1 | PlayerLoop | 60007.87
+1150 | TimeUpdate.WaitForLastPresentationAndUpdateTime | 5.811
+1152 | GfxDeviceD3D12.WaitForLastPresent | 5.8023
+1153 | DXGI.WaitOnSwapChain | 5.7968
+1155 | SetPlayerPause | 1.7491
+632 | PostLateUpdate.FinishFrameRendering | 1.6182
+641 | UnityEngine.CoreModule.dll!UnityEngine.Rendering::RenderPipelineManager.DoRenderLoop_Internal() [Invoke] | 1.5488
+642 | Inl_UniversalRenderTotal | 1.5319
+1164 | SetPlayerFocus | 1.5123
+645 | Inl_RenderCameraStack | 1.4998
+653 | Inl_UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera | 0.779
+878 | Inl_ScriptableRenderContext.Submit | 0.6277
+1169 | FindObjectsOfType | 0.4179
+912 | UniversalRenderPipeline.RenderSingleCameraInternal: Main Camera | 0.3894
+915 | ExecuteRenderGraph | 0.3715
+189 | Update.ScriptRunBehaviourUpdate | 0.3499
+190 | BehaviourUpdate | 0.3483
+1163 | FindObjectsOfType | 0.321
+777 | Inl_ExecuteRenderGraph | 0.2322
+758 | Inl_RecordRenderGraph | 0.2135
+1156 | playerPaused.Invoke | 0.2109
+760 | Inl_On Record Render Graph | 0.2067
+656 | CullScriptable | 0.1989
+274 | PreLateUpdate.DirectorUpdateAnimationEnd | 0.1872

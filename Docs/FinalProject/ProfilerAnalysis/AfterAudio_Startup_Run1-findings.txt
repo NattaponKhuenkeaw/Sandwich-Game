@@ -1,0 +1,23 @@
+Startup capture loaded successfully: 2000 retained frames, Main Thread span ~7.629 s.
+Frame numbers below are 1-based relative positions in the retained capture.
+UI frame = final displayed frame - 2000 + relative frame.
+
+GameAudio.PreloadAudioData present at relative frames:
+798 (0.0147 ms), 877 (0.0267 ms), 908 (0.0227 ms), 923 (0.0236 ms),
+941 (0.0233 ms), 944 (0.0267 ms), 948 (0.0236 ms), 952 (0.0230 ms),
+955 (0.0261 ms), 958 (0.0210 ms).
+Controller.Update ~0.0005..0.0009 ms during preparation.
+These are LoadAudioData submission sample durations, NOT full asynchronous
+decode durations or total preparation time.
+
+Recommended first screenshot: relative frame 877, search GameAudio.PreloadAudioData
+on Main Thread Hierarchy, expected CPU 4.5455 ms and preload 0.0267 ms.
+Wait for UI toolbar frame range confirmation before providing absolute UI number.
+
+Startup spike relative frame 796: CPU 141.8654 ms,
+EarlyUpdate.UpdatePreloading/Application.WaitForAsyncOperationToComplete ~126 ms.
+Controller.Start invoke 6.2834 ms, GameAudio.Awake 5.3641 ms.
+SoundManager.LoadFMODSound total 0.0677 ms across 7 calls on this frame.
+Do not attribute whole startup spike to audio or hide it in validation.
+Relative frame 969: CPU20.4735 ms, Controller.Start coroutine17.6358 ms.
+Tail frame1999 has focus/pause markers; exclude from gameplay evidence.

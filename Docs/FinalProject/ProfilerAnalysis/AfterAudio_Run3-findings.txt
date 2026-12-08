@@ -1,0 +1,39 @@
+Round 3 segmented audio capture inspection
+
+All frame IDs below are relative 1-based positions in retained files.
+Convert using UI_frame = displayed_last_frame - retained_count + relative_frame.
+
+PickupRaw: 999 frames, summed Main Thread time4.7002s.
+SoundHandle.Instance.CreateChannel at relative1 (0.0132ms),287 (0.0162ms),
+584 (2 calls totaling0.0163ms). Frame287 CPU6.0525ms; frame584 CPU3.2852ms.
+These establish voice/channel starts during the short pickup/raw segment;
+native samples do not name the clip or directly label pickup/drop/raw.
+
+Cooked: 1901 frames, summed Main Thread time9.1925s.
+Relative1651 CPU5.0567ms; Controller.Update0.1832ms.
+Within Controller.Update: visual deactivate/activate sequence followed by
+SoundHandle.Instance.CreateChannel0.0196ms.
+This matches the code's cooked visual switch and cooked frying loop start.
+
+Burned: 2000 frames, summed Main Thread time9.6825s.
+Relative1396 CPU3.7156ms; Controller.Update0.1917ms.
+Visual deactivate/activate plus additional activation and CreateChannel0.0153ms
+matches burned visual switch, banner activation, and burned frying loop start.
+Additional channel starts at1835 (0.0206ms) and1930 (0.0176ms).
+
+No SoundManager.LoadFMODSound samples on Main Thread in any of the three files.
+No claim that asynchronous audio worker time is zero.
+No explicit named gameplay-event or clip metadata, so event labels above are
+code-correlated evidence rather than direct event annotations.
+Not a cold first-use validation: user may already have triggered cooked/burned
+audio earlier in the same process before these segments.
+
+Do not hide the initial waits:
+PickupRaw relative3 CPU40.1670ms, WaitForLastPresent36.6564ms.
+Cooked relative3 CPU47.2407ms, WaitForLastPresent43.9640ms.
+These markers show presentation waits; exact cause is not proven.
+Burned largest no-focus/pause frame relative166 CPU8.4101ms.
+
+Screenshot priority: Cooked1651 (visual and channel start), Burned1396,
+PickupRaw584 (channel starts), with matching NoLoadFMOD search if useful.
+Confirm each UI's displayed range before instructing absolute frame numbers.

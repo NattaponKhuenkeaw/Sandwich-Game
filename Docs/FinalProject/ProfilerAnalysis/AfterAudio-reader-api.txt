@@ -1,0 +1,17 @@
+firstFrameIndex False
+lastFrameIndex False
+selectedPropertyPath True
+enabled True
+profileGPU True
+profileEditor True
+deepProfiling True
+memoryRecordMode True
+directConnectionUrl False
+connectedProfiler True
+miniMemoryOverview False
+usedHeapSize False
+objectCount False
+isGPUProfilerSupportedByOS False
+isGPUProfilerSupported False
+isGPUProfilerBuggyOnDriver False
+profilerInternalSessionMetaDataGuid False

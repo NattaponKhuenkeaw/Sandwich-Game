@@ -1,0 +1,237 @@
+{
+  "neighbors": [
+    {
+      "frame": 299,
+      "markers": {
+        "Main Thread": {
+          "count": 1,
+          "total_ms": 4.4918
+        },
+        "PlayerLoop": {
+          "count": 1,
+          "total_ms": 4.4481
+        },
+        "SoundManager.LoadFMODSound": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SoundManager.GetHandle": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Instantiate": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Inl_UniversalRenderTotal": {
+          "count": 1,
+          "total_ms": 2.0006
+        },
+        "GC.Collect": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "GC.CollectIncremental": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerFocus": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerPause": {
+          "count": 0,
+          "total_ms": 0
+        }
+      }
+    },
+    {
+      "frame": 300,
+      "markers": {
+        "Main Thread": {
+          "count": 1,
+          "total_ms": 8.8787
+        },
+        "PlayerLoop": {
+          "count": 1,
+          "total_ms": 8.8556
+        },
+        "SoundManager.LoadFMODSound": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SoundManager.GetHandle": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Instantiate": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Inl_UniversalRenderTotal": {
+          "count": 1,
+          "total_ms": 1.992
+        },
+        "GC.Collect": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "GC.CollectIncremental": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerFocus": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerPause": {
+          "count": 0,
+          "total_ms": 0
+        }
+      }
+    },
+    {
+      "frame": 301,
+      "markers": {
+        "Main Thread": {
+          "count": 1,
+          "total_ms": 135.0437
+        },
+        "PlayerLoop": {
+          "count": 1,
+          "total_ms": 135.011688
+        },
+        "SoundManager.LoadFMODSound": {
+          "count": 1,
+          "total_ms": 130.344
+        },
+        "SoundManager.GetHandle": {
+          "count": 1,
+          "total_ms": 130.3476
+        },
+        "Instantiate": {
+          "count": 1,
+          "total_ms": 0.2539
+        },
+        "Inl_UniversalRenderTotal": {
+          "count": 1,
+          "total_ms": 1.8457
+        },
+        "GC.Collect": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "GC.CollectIncremental": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerFocus": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerPause": {
+          "count": 0,
+          "total_ms": 0
+        }
+      }
+    },
+    {
+      "frame": 302,
+      "markers": {
+        "Main Thread": {
+          "count": 1,
+          "total_ms": 12.4059
+        },
+        "PlayerLoop": {
+          "count": 1,
+          "total_ms": 12.3717
+        },
+        "SoundManager.LoadFMODSound": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SoundManager.GetHandle": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Instantiate": {
+          "count": 1,
+          "total_ms": 6.2321
+        },
+        "Inl_UniversalRenderTotal": {
+          "count": 1,
+          "total_ms": 1.8153
+        },
+        "GC.Collect": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "GC.CollectIncremental": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerFocus": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerPause": {
+          "count": 0,
+          "total_ms": 0
+        }
+      }
+    },
+    {
+      "frame": 303,
+      "markers": {
+        "Main Thread": {
+          "count": 1,
+          "total_ms": 8.3717
+        },
+        "PlayerLoop": {
+          "count": 1,
+          "total_ms": 8.3431
+        },
+        "SoundManager.LoadFMODSound": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SoundManager.GetHandle": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Instantiate": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "Inl_UniversalRenderTotal": {
+          "count": 1,
+          "total_ms": 1.8037
+        },
+        "GC.Collect": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "GC.CollectIncremental": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerFocus": {
+          "count": 0,
+          "total_ms": 0
+        },
+        "SetPlayerPause": {
+          "count": 0,
+          "total_ms": 0
+        }
+      }
+    }
+  ],
+  "sound_load_share_percent": 96.51986727259397,
+  "cause": "Synchronous native audio loading inside SandwichGameController.Update; exact clip not identified from extracted markers",
+  "not_observed": [
+    "GC.Collect",
+    "SetPlayerFocus",
+    "SetPlayerPause"
+  ],
+  "settings_evidence": "RawMeatFrying.mp3 and CustomerTimeLow01.mp3 import metadata: loadType 0, preloadAudioData 0, loadInBackground 0; exact loaded clip unconfirmed"
+}

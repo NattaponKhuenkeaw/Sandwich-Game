@@ -62,6 +62,11 @@ namespace SandwichGame
             bannerText.gameObject.SetActive(true);
         }
 
+        public void HideBanner()
+        {
+            if (bannerText != null) bannerText.gameObject.SetActive(false);
+        }
+
         public void FloatScore(string message)
         {
             floatingText.text = message;

@@ -11,6 +11,7 @@ namespace SandwichGame
         public Vector2 SpeedRange = new Vector2(4f, 6f);
         public Vector2 SpawnInterval = new Vector2(4f, 7f);
         public int MaxCars = 4;
+        [SerializeField] bool useFixedVehicleOrder;
         class Trip { public GameObject Car; public Vector3 Start, End; public float Speed; }
         readonly List<Trip> trips = new List<Trip>();
         readonly Dictionary<GameObject, Stack<GameObject>> pool = new Dictionary<GameObject, Stack<GameObject>>();
@@ -18,6 +19,7 @@ namespace SandwichGame
         SandwichGameController controller;
         float nextSpawn;
         int previousType = -1;
+        int nextVehicleIndex;
         bool reverse;
         void Start() { controller = FindFirstObjectByType<SandwichGameController>(); nextSpawn = 1f; }
         void Update()
@@ -37,15 +39,29 @@ namespace SandwichGame
             nextSpawn -= Time.deltaTime;
             if (nextSpawn <= 0f && trips.Count < MaxCars)
             {
-                SpawnCar(); nextSpawn = Random.Range(SpawnInterval.x, SpawnInterval.y);
+                SpawnCar();
+                if (useFixedVehicleOrder)
+                    nextSpawn = Mathf.Max(0f, nextSpawn + SpawnInterval.x);
+                else
+                    nextSpawn = Random.Range(SpawnInterval.x, SpawnInterval.y);
             }
         }
         void SpawnCar()
         {
             if (CarPrefabs == null || CarPrefabs.Length == 0) return;
-            int type = Random.Range(0, CarPrefabs.Length);
-            if (CarPrefabs.Length > 1 && type == previousType) type = (type + Random.Range(1, CarPrefabs.Length)) % CarPrefabs.Length;
-            previousType = type;
+            int type;
+            if (useFixedVehicleOrder)
+            {
+                type = nextVehicleIndex;
+                nextVehicleIndex = (nextVehicleIndex + 1) % CarPrefabs.Length;
+            }
+            else
+            {
+                type = Random.Range(0, CarPrefabs.Length);
+                if (CarPrefabs.Length > 1 && type == previousType)
+                    type = (type + Random.Range(1, CarPrefabs.Length)) % CarPrefabs.Length;
+                previousType = type;
+            }
             var prefab = CarPrefabs[type]; if (prefab == null) return;
             if (!pool.TryGetValue(prefab, out var available)) { available = new Stack<GameObject>(); pool.Add(prefab, available); }
             var car = available.Count > 0 ? available.Pop() : Instantiate(prefab, transform);
@@ -58,7 +74,8 @@ namespace SandwichGame
             Vector3 end = (reverse ? transform.position : RoadEnd.position) + offset;
             car.transform.SetPositionAndRotation(start, Quaternion.LookRotation(end - start, Vector3.up));
             car.SetActive(true);
-            trips.Add(new Trip { Car = car, Start = start, End = end, Speed = Random.Range(SpeedRange.x, SpeedRange.y) });
+            float speed = useFixedVehicleOrder ? SpeedRange.x : Random.Range(SpeedRange.x, SpeedRange.y);
+            trips.Add(new Trip { Car = car, Start = start, End = end, Speed = speed });
             reverse = !reverse;
         }
         void OnDrawGizmosSelected()

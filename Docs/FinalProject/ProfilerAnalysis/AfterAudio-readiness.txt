@@ -1,0 +1,21 @@
+AfterAudio readiness — 2026-12-08
+
+Packages/manifest.json aligned with installed/resolved Unity 6000.3 packages:
+URP 17.3.0, uGUI 2.0.0, Test Framework 1.6.0, Multiplayer Center 1.0.1.
+No remaining direct dependency version mismatches against packages-lock.json.
+
+StyleCustomerOrders now repairs references and validates CustomerOrderUI fields
+for current UI prefabs instead of requiring the legacy OrderPanelFrame child.
+Legacy bubble validation remains in place for customers without CustomerOrderUI.
+Temp/CustomerOrderStyleV2.complete was produced successfully after compilation.
+
+Actual Windows64 build succeeded: 0 errors, 485 warnings, 34.30 seconds.
+Output: Builds/AfterAudio/Sandwich Game.exe
+Options: Development + ConnectWithProfiler; DeepProfiling not enabled.
+Menu and SampleScene included; PC_RPAsset_Compatible verified.
+Warnings include AI compute shader variants. No claim of warning-free build.
+Temporary build-check script removed after completion.
+
+Audio performance has NOT been measured in this build yet.
+Use a new-buildings pre-audio-change build for BeforeAudio, not old-buildings baseline.
+Preserve full BeforeAudio build folder and compare cold first-use audio events.

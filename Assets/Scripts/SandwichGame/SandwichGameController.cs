@@ -27,16 +27,23 @@ namespace SandwichGame
         LevelCompleteView levelCompleteView;
         GameOverView gameOverView;
         PauseMenu pauseMenu;
+        bool preparingGame = true;
         public bool CanPause => phase == GamePhase.Playing || phase == GamePhase.RoundEnd;
         public bool IsGameplayActive => phase == GamePhase.Playing;
 
-        void Start()
+        IEnumerator Start()
         {
-            Application.targetFrameRate = 60;
+            Application.targetFrameRate = -1;
             BindScene();
             AudioSettings.Initialize();
-            BeginGame();
             pauseMenu = Instantiate(Resources.Load<PauseMenu>("UI/PauseCanvas"), transform);
+            hud.Refresh(round, roundLeft, score, target, lives);
+            hud.ShowBanner("กำลังเตรียมเกม...", float.PositiveInfinity);
+            yield return null;
+            yield return gameAudio.PrepareForGameplay();
+            hud.HideBanner();
+            preparingGame = false;
+            BeginGame();
         }
 
         void BindScene()
@@ -81,6 +88,7 @@ namespace SandwichGame
 
         void Update()
         {
+            if (preparingGame) return;
             if (pauseMenu != null && pauseMenu.IsPaused) return;
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             HandleLevelTestShortcut();

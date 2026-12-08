@@ -1,0 +1,8 @@
+Result: Succeeded
+Errors: 0
+Warnings: 485
+Duration: 00:00:34.3025244
+Output: D:/Unity/project/Sandwich-Game/Builds/AfterAudio/Sandwich Game.exe
+Unity: 6000.3.4f1
+Options: Development, ConnectWithProfiler; DeepProfiling disabled
+Customer UI validation passed. Audio preload code included.
